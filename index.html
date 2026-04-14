@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	<script src="script.js" defer></script>
+</head>
+
+<style>
+	.texts{
+		display: flex;
+		justify-content: space-around;
+		flex-wrap: wrap;
+	}
+
+	button{
+		display: block;
+		font-size: 1.5rem;
+		padding: 10px 30px;
+		border-radius: 10px;
+		cursor: pointer;
+		margin: 0 auto;
+		transition: .2s;
+		background-color: seashell;
+		border: 2px solid orange;
+	}
+
+	button:hover{
+		background-color: orange;
+		color: white;
+	}
+
+
+	.selectsut{
+		font-size: 1.4rem;
+	}
+
+</style>
+
+<body>
+
+<div class="generator">
+	<div class="texts">
+		<div>
+			Учреждения: <br><textarea name="" id="" cols="30" rows="10"></textarea> <br><br>
+		</div>
+		<div>
+			Мероприятия: <br><textarea name="" id="" cols="30" rows="10"></textarea> <br><br>
+		</div>
+		<div>
+			Время: <br><textarea name="" id="" cols="30" rows="10"></textarea> <br><br>
+		</div>
+		<div>
+			Допускаются: <br><textarea name="" id="" cols="30" rows="10"></textarea> <br><br>
+		</div>
+		<div>
+			Максимальное кол-во человек: <br><textarea name="" id="" cols="30" rows="10"></textarea> <br><br>
+		</div>
+	</div>
+
+	<select name="typeofstd" id="typeofstd" class="selectsut">
+		<option value="Суббота СПО">Суббота СПО</option>
+		<option value="Университетская суббота">Университетская суббота</option>
+		<option value="День открытых дверей">День открытых дверей</option>
+		<option value="Суббота для детей с ОВЗ">Суббота для детей с ОВЗ</option>
+	</select>
+	<br>
+	<br>
+
+	<input type="date" id="pickdate" class="selectsut">
+
+	<button id="button">
+		Сгенерировать анонс
+	</button>
+
+	
+
+</div>
+	
+	
+
+
+	<div id="output">
+		«Субботы СПО» в РСО-Алания
+		<br><br>
+		В эту субботу, 20 апреля, в РСО-Алания пройдет очередная «Суббота СПО». 
+		<br><br>
+		Ссылка для регистрации:
+		https://docs.google.com/spreadsheets/d/1EDPF2O6Od7DFuDdUrOdoqEgsbUvAF9MHLK2QDDa6mDc/edit#gid=0
+		<br><br><br>
+		Делимся с вами расписанием! <br><br>
+	</div>
+</body>
+</html>
